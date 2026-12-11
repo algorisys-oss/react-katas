@@ -1,0 +1,132 @@
+{
+  "name": "React 19 Developer Path",
+  "description": "Master React 19 from fundamentals to architecture: hooks, performance, advanced patterns, state, accessibility and machine-coding interview builds — all from first principles, no UI libraries.",
+  "role": "react-developer",
+  "tech_stack": [
+    "React",
+    "TypeScript",
+    "Frontend"
+  ],
+  "kata_app_url": "https://algorisys-oss.github.io/react-katas/",
+  "is_active": true,
+  "phases": [
+    {
+      "id": "react-phase-1-fundamentals",
+      "name": "Phase 1: Fundamentals",
+      "description": "JSX, components, props, state, events and rendering lists.",
+      "kata_ids": [
+        "jsx-basics",
+        "element-vs-component",
+        "components-props",
+        "state-basics",
+        "event-handling",
+        "conditional-rendering"
+      ],
+      "passing_score": 60,
+      "order": 1
+    },
+    {
+      "id": "react-phase-2-hooks",
+      "name": "Phase 2: Hooks & Side Effects",
+      "description": "useState, useEffect, refs, custom hooks and side effects done right.",
+      "kata_ids": [
+        "useeffect-fundamentals",
+        "useeffect-cleanup",
+        "useref",
+        "custom-hooks",
+        "usereducer",
+        "memoization-when-needed",
+        "behavioral-hooks"
+      ],
+      "passing_score": 60,
+      "order": 2
+    },
+    {
+      "id": "react-phase-3-performance",
+      "name": "Phase 3: Performance Optimization",
+      "description": "Memoisation, rendering behaviour, code splitting and measuring performance.",
+      "kata_ids": [
+        "render-timing-reconciliation",
+        "component-composition",
+        "react-memo",
+        "code-splitting",
+        "provider-pattern",
+        "profiling-debugging",
+        "react-19-compiler",
+        "virtualization"
+      ],
+      "passing_score": 60,
+      "order": 3
+    },
+    {
+      "id": "react-phase-4-patterns",
+      "name": "Phase 4: Advanced Patterns",
+      "description": "Composition, compound components, render props and headless primitives.",
+      "kata_ids": [
+        "compound-components",
+        "compound-components-tabs",
+        "render-props",
+        "higher-order-components",
+        "controlled-uncontrolled",
+        "portal-pattern",
+        "as-child-pattern",
+        "children-as-data",
+        "slots-pattern"
+      ],
+      "passing_score": 60,
+      "order": 4
+    },
+    {
+      "id": "react-phase-5-state",
+      "name": "Phase 5: State Management",
+      "description": "Reducers, context and choosing where state should live.",
+      "kata_ids": [
+        "context-deep-dive",
+        "context-selectors",
+        "state-machines",
+        "global-state-patterns"
+      ],
+      "passing_score": 60,
+      "order": 5
+    },
+    {
+      "id": "react-phase-6-accessibility",
+      "name": "Phase 6: Accessibility & Production",
+      "description": "Accessible components, focus management and production readiness.",
+      "kata_ids": [
+        "aria-fundamentals",
+        "keyboard-navigation",
+        "accessible-forms",
+        "testing-accessibility"
+      ],
+      "passing_score": 60,
+      "order": 6
+    },
+    {
+      "id": "react-phase-7-machine-coding",
+      "name": "Phase 7: Machine Coding Challenges",
+      "description": "Interview-style builds: file explorer, typeahead, toasts, drag & drop, infinite scroll.",
+      "kata_ids": [
+        "file-explorer",
+        "auto-complete",
+        "toast-system",
+        "drag-and-drop",
+        "infinite-scroll"
+      ],
+      "passing_score": 60,
+      "order": 7
+    },
+    {
+      "id": "react-phase-8-architecture",
+      "name": "Phase 8: Architecture & Leadership",
+      "description": "Architect-level framing: governance, performance budgets and leading large codebases.",
+      "kata_ids": [
+        "migrating-legacy-react",
+        "design-system-governance",
+        "performance-budgets"
+      ],
+      "passing_score": 60,
+      "order": 8
+    }
+  ]
+}

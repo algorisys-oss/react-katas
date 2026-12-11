@@ -1,0 +1,2 @@
+import{j as r}from"./react-vendor-olMRkPl8.js";import"./playground-runtime-BRBIY9uN.js";function a(){return r.jsxs("div",{style:{padding:"var(--space-4)",background:"var(--surface-accent)",borderRadius:"var(--radius-md)"},children:[r.jsx("h3",{children:"Another Lazy Component!"}),r.jsx("p",{children:"This is also code-split and loaded on demand."})]})}export{a as default};
+//# sourceMappingURL=AnotherComponent-Duro-SaB.js.map

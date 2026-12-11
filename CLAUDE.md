@@ -254,6 +254,8 @@ Editing tier sequences: just update `INTERVIEW_SEQUENCES` in `interview-tiers.ts
 - `useProgress()` hook stores completed lesson IDs in localStorage under `react-katas-progress`.
 - Completion requires: scroll to bottom OR short content, plus 30+ seconds reading time.
 - No backend/auth — browser-only persistence.
+- **Embedded in SkillzEngine** (iframe with `?se_api&se_path&se_kata`): progress comes from SkillzEngine over postMessage instead, completion is one-way, and the header, footer, sidebar, interview tiers and Previous/Next are hidden. Opened directly, nothing changes. See `docs/skillzengine_embedded_mode.md`; code in `src/skillzengine/`.
+- **New lessons** appear in SkillzEngine automatically: `kata-catalog.json` and `learning-path-metadata.json` are generated from `routes.ts` at build time (`skillzEngineFiles` in `vite.config.ts`). Lesson ids are SkillzEngine kata ids, so **don't rename an id** once it's in use.
 
 ## Code Style
 

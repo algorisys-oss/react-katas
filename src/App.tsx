@@ -15,6 +15,7 @@ import { SiteHeader } from '@components/header/site-header'
 import { SiteFooter } from '@components/footer/site-footer'
 import styles from './App.module.css'
 import { useProgress } from '@hooks/use-progress'
+import { isEmbedded, reportOpened } from './skillzengine/bridge'
 import '@hooks/use-theme' // Initializes theme from localStorage on load
 
 function getInterviewAdjacent(tier: Tier, currentLessonId: string) {
@@ -85,6 +86,8 @@ class LessonErrorBoundary extends Component<
 // Page chrome shared by every route: header on top, footer pinned to the
 // bottom of the shell, route content in between.
 function Shell({ children }: { children: ReactNode }) {
+    // Inside SkillzEngine the host page owns the chrome: no header or footer.
+    if (isEmbedded) return <div className={styles.appShell}>{children}</div>
     return (
         <div className={styles.appShell}>
             <SiteHeader />
@@ -188,6 +191,22 @@ function AppContent() {
         return () => window.removeEventListener('scroll', handleScroll)
     }, [])
 
+    // Embedded in SkillzEngine: tell the host which lesson is open (null for
+    // other pages), so it can highlight it or send the learner back.
+    const currentLessonId = currentLesson?.id ?? null
+    useEffect(() => {
+        if (isEmbedded) reportOpened(currentLessonId)
+    }, [currentLessonId, pathOnly])
+
+    // Embedded: only lessons are shown; SkillzEngine's sidebar is the navigation.
+    if (isEmbedded && !currentLesson) {
+        return (
+            <Shell>
+                <EmbeddedPlaceholder />
+            </Shell>
+        )
+    }
+
     // Interview Role Play landing
     if (pathOnly === '/interview') {
         return (
@@ -247,7 +266,8 @@ function AppContent() {
 
     return (
         <Shell>
-            <div className={appClass}>
+            <div className={isEmbedded ? styles.embedded : appClass}>
+            {!isEmbedded && (
             <aside className={styles.sidebar}>
                 {activeTier ? (
                     <InterviewSidebar
@@ -260,7 +280,8 @@ function AppContent() {
                     <Sidebar completedLessons={completedLessons} collapsed={collapsed} onToggleCollapse={toggleSidebar} />
                 )}
             </aside>
-            <main className={styles.mainContent}>
+            )}
+            <main className={isEmbedded ? styles.embeddedMain : styles.mainContent}>
                 <LessonErrorBoundary resetKey={currentPath}>
                     <Suspense fallback={<div className={styles.loading} />}>
                         <LessonComponent />
@@ -281,7 +302,9 @@ function AppContent() {
                         <div>
                             <h3>Lesson Complete?</h3>
                             <p style={{ color: 'var(--text-secondary)', fontSize: 'var(--font-size-sm)' }}>
-                                Mark this lesson as complete to track your progress.
+                                {isEmbedded
+                                    ? 'Mark this lesson as complete to save your progress in your learning path.'
+                                    : 'Mark this lesson as complete to track your progress.'}
                             </p>
                             {!isCompleted && !canComplete && (
                                 <div style={{ fontSize: '12px', color: 'var(--text-tertiary)', marginTop: 4 }}>
@@ -298,7 +321,8 @@ function AppContent() {
                         </div>
                         <button
                             onClick={() => canComplete && toggleLessonCompletion(currentLesson.id)}
-                            disabled={!canComplete}
+                            // Embedded completion is one-way: SkillzEngine has no "un-complete".
+                            disabled={!canComplete || (isEmbedded && isCompleted)}
                             style={{
                                 padding: 'var(--space-3) var(--space-6)',
                                 background: isCompleted
@@ -329,6 +353,7 @@ function AppContent() {
                         </button>
                     </div>
 
+                    {!isEmbedded && (
                     <div style={{
                         display: 'flex',
                         justifyContent: 'space-between',
@@ -387,10 +412,29 @@ function AppContent() {
                             </Link>
                         ) : <div />}
                     </div>
+                    )}
                 </div>
             </main>
             </div>
         </Shell>
+    )
+}
+
+// Embedded in SkillzEngine on a non-lesson page (normally only for a moment:
+// SkillzEngine sends the iframe to a lesson of the learner's path).
+function EmbeddedPlaceholder() {
+    return (
+        <div style={{
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'center',
+            minHeight: '60vh',
+            padding: 'var(--space-8)',
+            textAlign: 'center',
+            color: 'var(--text-secondary)',
+        }}>
+            <p>Choose a kata from your learning path to begin.</p>
+        </div>
     )
 }
 

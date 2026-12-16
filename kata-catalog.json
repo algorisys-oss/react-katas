@@ -1,0 +1,430 @@
+{
+  "version": 1,
+  "app": "react-katas",
+  "capabilities": {
+    "needs_token": false
+  },
+  "tracks": [
+    {
+      "key": "react",
+      "name": "React 19",
+      "prefix": "/lessons"
+    }
+  ],
+  "katas": [
+    {
+      "id": "jsx-basics",
+      "title": "JSX Basics",
+      "track": "react",
+      "track_name": "React 19",
+      "section": "1. Fundamentals",
+      "path": "#/lessons/jsx-basics",
+      "description": "Understanding JSX syntax, expressions, and how React transforms JSX"
+    },
+    {
+      "id": "element-vs-component",
+      "title": "Element vs Component",
+      "track": "react",
+      "track_name": "React 19",
+      "section": "1. Fundamentals",
+      "path": "#/lessons/element-vs-component",
+      "description": "Understanding the fundamental distinction between React elements and components"
+    },
+    {
+      "id": "components-props",
+      "title": "Components & Props",
+      "track": "react",
+      "track_name": "React 19",
+      "section": "1. Fundamentals",
+      "path": "#/lessons/components-props",
+      "description": "Building reusable components with props and composition"
+    },
+    {
+      "id": "state-basics",
+      "title": "State Basics",
+      "track": "react",
+      "track_name": "React 19",
+      "section": "1. Fundamentals",
+      "path": "#/lessons/state-basics",
+      "description": "Managing component state with useState hook"
+    },
+    {
+      "id": "event-handling",
+      "title": "Event Handling",
+      "track": "react",
+      "track_name": "React 19",
+      "section": "1. Fundamentals",
+      "path": "#/lessons/event-handling",
+      "description": "Handling user interactions and synthetic events"
+    },
+    {
+      "id": "conditional-rendering",
+      "title": "Conditional Rendering",
+      "track": "react",
+      "track_name": "React 19",
+      "section": "1. Fundamentals",
+      "path": "#/lessons/conditional-rendering",
+      "description": "Patterns for rendering UI conditionally"
+    },
+    {
+      "id": "useeffect-fundamentals",
+      "title": "useEffect Fundamentals",
+      "track": "react",
+      "track_name": "React 19",
+      "section": "2. Hooks & Side Effects",
+      "path": "#/lessons/useeffect-fundamentals",
+      "description": "Understanding side effects and the useEffect hook"
+    },
+    {
+      "id": "useeffect-cleanup",
+      "title": "useEffect Cleanup",
+      "track": "react",
+      "track_name": "React 19",
+      "section": "2. Hooks & Side Effects",
+      "path": "#/lessons/useeffect-cleanup",
+      "description": "Cleaning up subscriptions and preventing memory leaks"
+    },
+    {
+      "id": "useref",
+      "title": "useRef Hook",
+      "track": "react",
+      "track_name": "React 19",
+      "section": "2. Hooks & Side Effects",
+      "path": "#/lessons/useref",
+      "description": "DOM access and mutable values with useRef"
+    },
+    {
+      "id": "custom-hooks",
+      "title": "Custom Hooks",
+      "track": "react",
+      "track_name": "React 19",
+      "section": "2. Hooks & Side Effects",
+      "path": "#/lessons/custom-hooks",
+      "description": "Creating reusable logic with custom hooks"
+    },
+    {
+      "id": "usereducer",
+      "title": "useReducer Hook",
+      "track": "react",
+      "track_name": "React 19",
+      "section": "2. Hooks & Side Effects",
+      "path": "#/lessons/usereducer",
+      "description": "Managing complex state with useReducer"
+    },
+    {
+      "id": "memoization-when-needed",
+      "title": "Memoization (When You Need It)",
+      "track": "react",
+      "track_name": "React 19",
+      "section": "2. Hooks & Side Effects",
+      "path": "#/lessons/memoization-when-needed",
+      "description": "Understanding when manual memoization is still necessary in React 19"
+    },
+    {
+      "id": "behavioral-hooks",
+      "title": "Behavioral Hooks",
+      "track": "react",
+      "track_name": "React 19",
+      "section": "2. Hooks & Side Effects",
+      "path": "#/lessons/behavioral-hooks",
+      "description": "Extracting reusable behavior into custom hooks without coupling to UI"
+    },
+    {
+      "id": "render-timing-reconciliation",
+      "title": "Render Timing & Reconciliation",
+      "track": "react",
+      "track_name": "React 19",
+      "section": "3. Performance Optimization",
+      "path": "#/lessons/render-timing-reconciliation",
+      "description": "Understanding when React re-renders and how reconciliation works"
+    },
+    {
+      "id": "component-composition",
+      "title": "Component Composition",
+      "track": "react",
+      "track_name": "React 19",
+      "section": "3. Performance Optimization",
+      "path": "#/lessons/component-composition",
+      "description": "Using composition patterns to prevent unnecessary re-renders"
+    },
+    {
+      "id": "react-memo",
+      "title": "React.memo",
+      "track": "react",
+      "track_name": "React 19",
+      "section": "3. Performance Optimization",
+      "path": "#/lessons/react-memo",
+      "description": "Preventing component re-renders with React.memo"
+    },
+    {
+      "id": "code-splitting",
+      "title": "Code Splitting",
+      "track": "react",
+      "track_name": "React 19",
+      "section": "3. Performance Optimization",
+      "path": "#/lessons/code-splitting",
+      "description": "Lazy loading components with React.lazy and Suspense"
+    },
+    {
+      "id": "provider-pattern",
+      "title": "Provider Pattern",
+      "track": "react",
+      "track_name": "React 19",
+      "section": "3. Performance Optimization",
+      "path": "#/lessons/provider-pattern",
+      "description": "Optimizing context providers to prevent re-renders"
+    },
+    {
+      "id": "profiling-debugging",
+      "title": "Profiling & Debugging",
+      "track": "react",
+      "track_name": "React 19",
+      "section": "3. Performance Optimization",
+      "path": "#/lessons/profiling-debugging",
+      "description": "Using React DevTools to identify performance bottlenecks"
+    },
+    {
+      "id": "react-19-compiler",
+      "title": "React 19 Compiler",
+      "track": "react",
+      "track_name": "React 19",
+      "section": "3. Performance Optimization",
+      "path": "#/lessons/react-19-compiler",
+      "description": "Understanding automatic optimizations in React 19"
+    },
+    {
+      "id": "virtualization",
+      "title": "Virtualization (Windowing)",
+      "track": "react",
+      "track_name": "React 19",
+      "section": "3. Performance Optimization",
+      "path": "#/lessons/virtualization",
+      "description": "Efficiently rendering large datasets using windowing"
+    },
+    {
+      "id": "compound-components",
+      "title": "Compound Components",
+      "track": "react",
+      "track_name": "React 19",
+      "section": "4. Advanced Patterns",
+      "path": "#/lessons/compound-components",
+      "description": "Building flexible component APIs with compound pattern"
+    },
+    {
+      "id": "compound-components-tabs",
+      "title": "Compound Components: Tabs",
+      "track": "react",
+      "track_name": "React 19",
+      "section": "4. Advanced Patterns",
+      "path": "#/lessons/compound-components-tabs",
+      "description": "Building accessible Tabs with implicit indexing, separated subtrees, and controlled/uncontrolled modes"
+    },
+    {
+      "id": "render-props",
+      "title": "Render Props",
+      "track": "react",
+      "track_name": "React 19",
+      "section": "4. Advanced Patterns",
+      "path": "#/lessons/render-props",
+      "description": "Sharing logic between components with render props"
+    },
+    {
+      "id": "higher-order-components",
+      "title": "Higher-Order Components",
+      "track": "react",
+      "track_name": "React 19",
+      "section": "4. Advanced Patterns",
+      "path": "#/lessons/higher-order-components",
+      "description": "Enhancing components with HOC pattern"
+    },
+    {
+      "id": "controlled-uncontrolled",
+      "title": "Controlled vs Uncontrolled",
+      "track": "react",
+      "track_name": "React 19",
+      "section": "4. Advanced Patterns",
+      "path": "#/lessons/controlled-uncontrolled",
+      "description": "Understanding form control patterns"
+    },
+    {
+      "id": "portal-pattern",
+      "title": "Portal Pattern",
+      "track": "react",
+      "track_name": "React 19",
+      "section": "4. Advanced Patterns",
+      "path": "#/lessons/portal-pattern",
+      "description": "Rendering components outside the DOM hierarchy"
+    },
+    {
+      "id": "as-child-pattern",
+      "title": "asChild Pattern",
+      "track": "react",
+      "track_name": "React 19",
+      "section": "4. Advanced Patterns",
+      "path": "#/lessons/as-child-pattern",
+      "description": "Polymorphic rendering without wrapper divs, inspired by Radix UI"
+    },
+    {
+      "id": "children-as-data",
+      "title": "Children as Data",
+      "track": "react",
+      "track_name": "React 19",
+      "section": "4. Advanced Patterns",
+      "path": "#/lessons/children-as-data",
+      "description": "Using children props as metadata for parent components"
+    },
+    {
+      "id": "slots-pattern",
+      "title": "Slots Pattern",
+      "track": "react",
+      "track_name": "React 19",
+      "section": "4. Advanced Patterns",
+      "path": "#/lessons/slots-pattern",
+      "description": "Named ReactNode props for flexible component layouts"
+    },
+    {
+      "id": "context-deep-dive",
+      "title": "Context API Deep Dive",
+      "track": "react",
+      "track_name": "React 19",
+      "section": "5. State Management",
+      "path": "#/lessons/context-deep-dive",
+      "description": "Advanced context patterns and best practices"
+    },
+    {
+      "id": "context-selectors",
+      "title": "Context Selectors",
+      "track": "react",
+      "track_name": "React 19",
+      "section": "5. State Management",
+      "path": "#/lessons/context-selectors",
+      "description": "Building useContextSelector from scratch"
+    },
+    {
+      "id": "state-machines",
+      "title": "State Machines",
+      "track": "react",
+      "track_name": "React 19",
+      "section": "5. State Management",
+      "path": "#/lessons/state-machines",
+      "description": "Modeling UI state with finite state machines"
+    },
+    {
+      "id": "global-state-patterns",
+      "title": "Global State Patterns",
+      "track": "react",
+      "track_name": "React 19",
+      "section": "5. State Management",
+      "path": "#/lessons/global-state-patterns",
+      "description": "Managing global state without external libraries"
+    },
+    {
+      "id": "aria-fundamentals",
+      "title": "ARIA Fundamentals",
+      "track": "react",
+      "track_name": "React 19",
+      "section": "6. Accessibility & Production",
+      "path": "#/lessons/aria-fundamentals",
+      "description": "Understanding ARIA roles, states, and properties"
+    },
+    {
+      "id": "keyboard-navigation",
+      "title": "Keyboard Navigation",
+      "track": "react",
+      "track_name": "React 19",
+      "section": "6. Accessibility & Production",
+      "path": "#/lessons/keyboard-navigation",
+      "description": "Implementing keyboard accessibility patterns"
+    },
+    {
+      "id": "accessible-forms",
+      "title": "Accessible Forms",
+      "track": "react",
+      "track_name": "React 19",
+      "section": "6. Accessibility & Production",
+      "path": "#/lessons/accessible-forms",
+      "description": "Building forms with proper validation and error handling"
+    },
+    {
+      "id": "testing-accessibility",
+      "title": "Testing Accessibility",
+      "track": "react",
+      "track_name": "React 19",
+      "section": "6. Accessibility & Production",
+      "path": "#/lessons/testing-accessibility",
+      "description": "Automated and manual accessibility testing"
+    },
+    {
+      "id": "file-explorer",
+      "title": "File Explorer (Recursive)",
+      "track": "react",
+      "track_name": "React 19",
+      "section": "7. Machine Coding Challenges",
+      "path": "#/lessons/file-explorer",
+      "description": "Build a VS Code-like file tree with CRUD operations"
+    },
+    {
+      "id": "auto-complete",
+      "title": "Auto-complete (Typeahead)",
+      "track": "react",
+      "track_name": "React 19",
+      "section": "7. Machine Coding Challenges",
+      "path": "#/lessons/auto-complete",
+      "description": "Debounced search with caching and race condition handling"
+    },
+    {
+      "id": "toast-system",
+      "title": "Toast / Notification System",
+      "track": "react",
+      "track_name": "React 19",
+      "section": "7. Machine Coding Challenges",
+      "path": "#/lessons/toast-system",
+      "description": "Global notifications with Context and Portals"
+    },
+    {
+      "id": "drag-and-drop",
+      "title": "Drag & Drop (Kanban)",
+      "track": "react",
+      "track_name": "React 19",
+      "section": "7. Machine Coding Challenges",
+      "path": "#/lessons/drag-and-drop",
+      "description": "Native HTML5 Drag and Drop API"
+    },
+    {
+      "id": "infinite-scroll",
+      "title": "Infinite Scroll",
+      "track": "react",
+      "track_name": "React 19",
+      "section": "7. Machine Coding Challenges",
+      "path": "#/lessons/infinite-scroll",
+      "description": "Intersection Observer API for pagination"
+    },
+    {
+      "id": "migrating-legacy-react",
+      "title": "Migrating Legacy React to Modern",
+      "track": "react",
+      "track_name": "React 19",
+      "section": "8. Architecture & Leadership",
+      "path": "#/lessons/migrating-legacy-react",
+      "description": "Sequencing a multi-quarter modernization of a class-component monolith without freezing feature work"
+    },
+    {
+      "id": "design-system-governance",
+      "title": "Design-System Governance at Scale",
+      "track": "react",
+      "track_name": "React 19",
+      "section": "8. Architecture & Leadership",
+      "path": "#/lessons/design-system-governance",
+      "description": "Stakeholder management, RFC process, deprecation discipline, and the failure modes that fragment a system"
+    },
+    {
+      "id": "performance-budgets",
+      "title": "Long-Horizon Performance Budgets",
+      "track": "react",
+      "track_name": "React 19",
+      "section": "8. Architecture & Leadership",
+      "path": "#/lessons/performance-budgets",
+      "description": "Layered budgets (bundle, field, synthetic) and the org process that defends them through team rotation"
+    }
+  ]
+}
